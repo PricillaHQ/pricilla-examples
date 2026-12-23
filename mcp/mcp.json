@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pricilla": {
+      "type": "http",
+      "url": "https://api.pricilla.dev/mcp",
+      "headers": { "Authorization": "Bearer ${PRICILLA_API_KEY}" },
+      "tools": ["*"]
+    }
+  }
+}

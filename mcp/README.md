@@ -1,0 +1,32 @@
+# Use Pricilla from your AI agent
+
+The MCP server is at `https://api.pricilla.dev/mcp`. It needs [a free key](https://pricilla.dev/get-a-key), set as `PRICILLA_API_KEY` where your agent runs.
+
+| App | What to do |
+| --- | --- |
+| Claude Code | Copy [mcp.json](mcp.json) to `.mcp.json` in your project, or run the command below |
+| VS Code (Copilot) | Copy [mcp.json](mcp.json) to `.mcp.json` in your project |
+| Cursor | Copy [cursor.mcp.json](cursor.mcp.json) to `.cursor/mcp.json` in your project |
+
+```bash
+claude mcp add --transport http pricilla https://api.pricilla.dev/mcp --header "Authorization: Bearer $PRICILLA_API_KEY"
+```
+
+It doesn't work in apps that only connect by signing in, because it needs a key in a header.
+
+## Things to ask
+
+- "Find Vegemite 380g at Coles in every state and add it to my list."
+- "What would today's prices for my list cost? Don't fetch them yet."
+- "Get today's prices for my list and tell me what's on special."
+- "Show me the price history for Tim Tams in Victoria since January."
+
+## What each tool costs
+
+| Tool | Cost |
+| --- | --- |
+| `search`, `catalogue_list`, `catalogue_add`, `catalogue_remove`, `balance`, `coverage` | Free |
+| `prices` | A$0.175 for each page of up to 100 rows. Free with `quote_only` |
+| `history` | A$0.175 for each page of up to 100 rows |
+
+Your agent can spend your balance, so keep its approval prompt on for `prices` and `history`.

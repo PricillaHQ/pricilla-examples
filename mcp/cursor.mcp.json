@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pricilla": {
+      "url": "https://api.pricilla.dev/mcp",
+      "headers": { "Authorization": "Bearer ${env:PRICILLA_API_KEY}" }
+    }
+  }
+}
