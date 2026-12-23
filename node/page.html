@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My prices</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #1c1917; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 10px 0; border-top: 1px solid #e7e5e4; }
+  td:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .special { color: #c2410c; }
+  small, footer { color: #57534e; }
+</style>
+<h1>My prices</h1>
+<label>State <select id="state"><option>VIC<option>NSW<option>QLD<option>SA<option>WA<option>TAS<option>ACT<option>NT</select></label>
+<p id="message" role="status"></p>
+<table><tbody id="rows"></tbody></table>
+<footer>Prices by <a href="https://pricilla.dev">Pricilla</a></footer>
+<script type="module">
+  const [state, message, table] = ["state", "message", "rows"].map((id) => document.getElementById(id));
+  const dollars = (cents) => `$${(cents / 100).toFixed(2)}`;
+
+  async function show() {
+    message.textContent = "Loading…";
+    table.replaceChildren();
+    const chosen = state.value;
+    const response = await fetch(`/prices?state=${chosen}`).catch(() => null);
+    const rows = response?.ok ? await response.json() : null;
+    if (chosen !== state.value) return;
+    message.textContent = !rows ? "Couldn't get prices right now." : rows.length ? `Read on ${rows[0].date}` : "Nothing on your list has a price in this state.";
+    for (const row of rows ?? []) {
+      const line = table.insertRow();
+      const name = line.insertCell();
+      name.textContent = `${row.name} `;
+      const shop = document.createElement("small");
+      shop.textContent = [row.brand, row.size_text, row.chain].filter(Boolean).join(", ");
+      name.append(document.createElement("br"), shop);
+      const price = line.insertCell();
+      price.textContent = dollars(row.price_cents) + (row.special ? " special" : "");
+      price.className = row.special ? "special" : "";
+    }
+  }
+  state.addEventListener("change", show);
+  show();
+</script>
+</html>
