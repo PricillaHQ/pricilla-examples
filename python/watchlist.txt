@@ -1,0 +1,13 @@
+# One product key per line. Find them with: python find_products.py "vegemite" VIC
+coles:VIC:329607     # Arnott's Tim Tam Original 200g
+coles:VIC:5998852    # Vegemite 380g
+coles:VIC:123011     # Coca-Cola 1.25L
+coles:VIC:2358333    # Doritos Supreme Cheese 170g
+coles:VIC:2351709    # Cadbury Dairy Milk 180g
+coles:VIC:210160     # Coles Salted Butter 500g
+coles:VIC:8150288    # Coles Full Cream Milk 3L
+coles:VIC:9453478    # Coles Free Range Eggs 12 Pack 700g
+coles:VIC:4835171    # Coles Vine Ripened Tomatoes 500g
+coles:VIC:409499     # Coles Bananas, each
+aldi:VIC:000000000000398894    # Farmdale Full Cream Milk 3L
+aldi:VIC:000000000000405617    # Lodge Farms Free Range Eggs 700g
