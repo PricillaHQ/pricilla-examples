@@ -26,7 +26,7 @@ It doesn't work in apps that only connect by signing in, because it needs a key 
 | Tool | Cost |
 | --- | --- |
 | `search`, `catalogue_list`, `catalogue_add`, `catalogue_remove`, `balance`, `coverage` | Free |
-| `prices` | A$0.175 for each page of up to 100 rows. Free with `quote_only` |
-| `history` | A$0.175 for each page of up to 100 rows |
+| `prices` | A$0.175 for each page of up to 100 products, in every state on your list. Free with `quote_only` |
+| `history` | A$0.175 for each page of up to 100 days, in every state |
 
 Your agent can spend your balance, so keep its approval prompt on for `prices` and `history`.
