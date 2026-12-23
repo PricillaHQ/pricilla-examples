@@ -1,0 +1,37 @@
+# Saves your watchlist's prices once a week, for nothing: GitHub runs it, and up to 100 products fit in Pricilla's free A$1 a month.
+#
+# 1. Make a PRIVATE copy of this repo. The terms don't allow publishing the raw prices as a dataset.
+# 2. Move this file to .github/workflows/weekly-prices.yml
+# 3. Add your key in Settings > Secrets and variables > Actions, named PRICILLA_API_KEY
+# 4. For alerts in Discord, add a secret named DISCORD_WEBHOOK too
+name: Weekly prices
+
+on:
+  schedule:
+    - cron: "0 3 * * 4" # Thursday, 1pm in Queensland
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prices:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get this week's prices
+        run: python3 python/price_tracker.py
+        env:
+          PRICILLA_API_KEY: ${{ secrets.PRICILLA_API_KEY }}
+      - name: Say what got cheaper
+        run: python3 python/price_drops.py
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+      - name: Save them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --force python/prices.csv
+          git diff --cached --quiet || git commit -m "Prices for $(date +%F)"
+          git push
