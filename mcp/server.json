@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.pricilla/australian-grocery-prices",
+  "title": "Pricilla: Australian grocery prices",
+  "description": "Coles, ALDI, IGA and more Australian shop prices by state, with price history. Free key, no card.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pricilla.dev",
+  "repository": {
+    "url": "https://github.com/PricillaHQ/pricilla-examples",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.pricilla.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your free Pricilla key from https://pricilla.dev/get-a-key",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "Your Pricilla key. It starts with prc_live_",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
