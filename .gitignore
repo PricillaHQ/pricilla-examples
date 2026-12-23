@@ -1,0 +1,7 @@
+# Your own prices and key
+python/prices.csv
+python/history.csv
+python/history.svg
+.env
+__pycache__/
+node_modules/
