@@ -1,4 +1,4 @@
-"""Save one product's price history as a spreadsheet and a chart. Costs A$0.175 for each 100 rows.
+"""Save one product's price history as a spreadsheet and a chart. Costs A$0.175 for each 100 days with a price.
 
     python price_history.py coles:VIC:329607 2026-01-01
 """

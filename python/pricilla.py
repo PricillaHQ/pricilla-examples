@@ -41,8 +41,9 @@ class Pricilla:
                 with urllib.request.urlopen(request, timeout=60) as response:
                     return json.load(response)
             except urllib.error.HTTPError as error:
-                if error.code == 429 and attempt < 3:
-                    time.sleep(float(error.headers.get("Retry-After") or 1))
+                wait = float(error.headers.get("Retry-After") or 1)
+                if error.code == 429 and attempt < 3 and wait <= 30:  # longer waits are the daily search limit
+                    time.sleep(wait)
                     continue
                 try:
                     problem = json.load(error)["error"]
@@ -70,7 +71,7 @@ class Pricilla:
     def balance(self):
         return self.request("GET", "/v1/balance")
 
-    # A$0.175 for each page of up to 100 rows
+    # A$0.175 a page. A page is up to 100 products, each in every state on your list
     def prices(self, max_pages=1, **filters):
         """Prices for everything on your list. Asks for a free quote first, and stops if it's over max_pages."""
         quote = self.quote(**filters)
@@ -82,7 +83,7 @@ class Pricilla:
         return rows
 
     def history(self, product_key, max_pages=1, **dates):
-        """One product's prices, oldest first. Send dates as {"from": "2026-01-01", "to": "2026-12-23"}."""
+        """One product's prices, oldest first. A page is up to 100 days. Use coles:*:329607 for every state. Send dates as {"from": "2026-01-01", "to": "2026-12-23"}."""
         rows, page = [], 1
         while True:
             answer = self.request("GET", "/v1/history", {"product_key": product_key, **dates, "page": page})
