@@ -12,8 +12,9 @@ export async function request(method, path, { params = {}, body } = {}) {
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: body && JSON.stringify(body),
     });
-    if (response.status === 429 && attempt < 3) {
-      await new Promise((done) => setTimeout(done, 1000 * Number(response.headers.get("Retry-After") ?? 1)));
+    const wait = Number(response.headers.get("Retry-After") ?? 1);
+    if (response.status === 429 && attempt < 3 && wait <= 30) { // longer waits are the daily search limit
+      await new Promise((done) => setTimeout(done, 1000 * wait));
       continue;
     }
     const answer = await response.json().catch(() => null);
@@ -32,7 +33,7 @@ export const addToList = (items) => request("POST", "/v1/catalogue", { body: { i
 export const removeFromList = (items) => request("DELETE", "/v1/catalogue", { body: { items } });
 export const quote = (params) => request("GET", "/v1/prices/quote", { params });
 
-/** A$0.175 for each page of up to 100 rows. Asks for a free quote first, and stops if it's over maxPages. */
+/** A$0.175 a page. A page is up to 100 products, each in every state on your list. Asks for a free quote first, and stops if it's over maxPages. */
 export async function prices(params = {}, maxPages = 1) {
   const { pages } = await quote(params);
   if (pages > maxPages) throw new Error(`This needs ${pages} pages. Raise maxPages to allow it.`);

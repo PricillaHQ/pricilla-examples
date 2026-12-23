@@ -3,7 +3,7 @@
 //   ALLOWED_ORIGIN=https://your-app.example node api-proxy.mjs
 //   GET /                                            a small page that shows your list
 //   GET /search?q=vegemite&chain=coles&state=VIC    free
-//   GET /prices?state=VIC                            A$0.175 per 100 products on your list, at most once an hour
+//   GET /prices?state=VIC                            A$0.175 per 100 products on your list, at most once an hour, every state included
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { prices, search } from "./pricilla.mjs";
@@ -33,7 +33,7 @@ createServer(async (request, response) => {
     if (request.method !== "GET") return send(405, { error: "Only GET is allowed." });
     if (pathname === "/") return response.writeHead(200, { "Content-Type": "text/html; charset=utf-8" }).end(await readFile(new URL("page.html", import.meta.url)));
     if (state && !STATES.includes(state)) return send(400, { error: "Unknown state." });
-    if (pathname === "/prices") return send(200, await cached(`prices ${state}`, () => prices({ state })));
+    if (pathname === "/prices") return send(200, (await cached("prices", () => prices())).filter((row) => !state || row.state === state));
     if (pathname === "/search") {
       const q = (searchParams.get("q") ?? "").trim().toLowerCase().slice(0, 80);
       if (q.length < 2) return send(400, { error: "Send q, with at least 2 letters." });
