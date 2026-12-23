@@ -46,11 +46,11 @@ NT     $2.62  on special, marked as was $5.25
 | Compare Coles and ALDI by price per kg or litre | [compare_shops.py](python/compare_shops.py) | A$0.175 |
 | Compare Coles and Woolworths specials over a year | [coles_vs_woolworths.py](python/coles_vs_woolworths.py) | A$0.35 |
 | Chart a product's price history | [price_history.py](python/price_history.py) | From A$0.175 |
-| Show prices in a web app without exposing my key | [api-proxy.mjs](node/api-proxy.mjs) | A$0.175 an hour for each state people open |
+| Show prices in a web app without exposing my key | [api-proxy.mjs](node/api-proxy.mjs) | A$0.175 an hour at most |
 | Give prices to Claude Code, Cursor or VS Code | [mcp](mcp) | Free to search |
 | Have an AI build the app | [prompts](prompts) | |
 
-Costs are for up to 100 products. Prices cover everything on your list, so the scripts add what they need, and most take it off again afterwards.
+Costs are for up to 100 products, and extra states are free. Prices cover everything on your list, so the scripts add what they need, and most take it off again afterwards.
 
 ## Before you build
 
@@ -58,6 +58,7 @@ Costs are for up to 100 products. Prices cover everything on your list, so the s
 - **Woolworths** is history only, from September 2023 to 8 December 2026. Its website went offline that day after a cyber attack, and [online services won't be back until the new year](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html).
 - State prices come from one store in each state for most shops. [See every shop](https://pricilla.dev/docs#shops-and-history).
 - If we miss a day, there's no price for it. We never guess one.
+- One free key gets 300 searches a day.
 - Top-ups aren't open yet, so the free A$1 a month is the limit for now.
 - If you need thousands of products a day, other services cost less. [Compare them](https://pricilla.dev/compare).
 
