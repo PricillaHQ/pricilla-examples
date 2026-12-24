@@ -35,7 +35,7 @@ hermes mcp login pricilla
 agy plugin install https://github.com/PricillaHQ/pricilla-examples
 ```
 
-In Antigravity, then open `/plugin`, expand pricilla and choose Sign in.
+After installing it in Antigravity, open `/plugin`, expand pricilla and choose Sign in.
 
 ## Connect by signing in
 
