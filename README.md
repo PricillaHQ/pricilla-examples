@@ -10,6 +10,12 @@ Is a Coles special real? This checks the price history, up to 10 times an hour:
 curl "https://pricilla.dev/check?q=tim+tam&state=VIC"
 ```
 
+Or add it to your AI agent as a skill:
+
+```bash
+npx skills add PricillaHQ/pricilla-examples
+```
+
 ## Get your first prices
 
 1. [Get a free key](https://pricilla.dev/get-a-key). You get A$1 a month, which covers 5 requests of up to 100 prices.
@@ -49,6 +55,7 @@ NT     $2.62  on special, marked as was $5.25
 | Show prices in a web app without exposing my key | [api-proxy.mjs](node/api-proxy.mjs) | A$0.175 an hour at most |
 | Give prices to Claude Code, Cursor or VS Code | [mcp](mcp) | Free to search |
 | Have an AI build the app | [prompts](prompts) | |
+| Let your AI agent check Coles specials | [coles-special-checker](skills/coles-special-checker) | Free, no key |
 
 Costs are for up to 100 products, and extra states are free. Prices cover everything on your list, so the scripts add what they need, and most take it off again afterwards.
 
