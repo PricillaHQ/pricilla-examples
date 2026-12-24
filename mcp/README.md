@@ -1,6 +1,6 @@
 # Use Pricilla from your AI agent
 
-The MCP server is at `https://api.pricilla.dev/mcp`. It needs [a free key](https://pricilla.dev/get-a-key), set as `PRICILLA_API_KEY` where your agent runs.
+The MCP server is at `https://api.pricilla.dev/mcp`. It needs [a free key](https://pricilla.dev/account), set as `PRICILLA_API_KEY` where your agent runs.
 
 | App | What to do |
 | --- | --- |
@@ -16,8 +16,9 @@ It doesn't work in apps that only connect by signing in, because it needs a key 
 
 ## Things to ask
 
+- "Which shop is cheapest for Tim Tams in Queensland?"
+- "Doritos are half price at Coles. Is that a real special?"
 - "Find Vegemite 380g at Coles in every state and add it to my list."
-- "What would today's prices for my list cost? Don't fetch them yet."
 - "Get today's prices for my list and tell me what's on special."
 - "Show me the price history for Tim Tams in Victoria since January."
 
@@ -25,6 +26,7 @@ It doesn't work in apps that only connect by signing in, because it needs a key 
 
 | Tool | Cost |
 | --- | --- |
+| `compare_shops`: one product at every shop, and if its special is real | Free, up to 20 products an hour |
 | `search`, `catalogue_list`, `catalogue_add`, `catalogue_remove`, `balance`, `coverage` | Free |
 | `prices` | A$0.175 for each page of up to 100 products, in every state on your list. Free with `quote_only` |
 | `history` | A$0.175 for each page of up to 100 days, in every state |
