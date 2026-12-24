@@ -1,10 +1,10 @@
 # Australian grocery and retail price API: examples
 
-Get prices from Coles, ALDI, IGA and six more Australian shops in Python or Node.js, plus Woolworths price history, using the [Pricilla API](https://pricilla.dev). There are no packages to install.
+Get prices from Coles, ALDI, IGA and ten more Australian shops in Python or Node.js, plus Woolworths price history, using the [Pricilla API](https://pricilla.dev). There are no packages to install.
 
 ## Try it without a key
 
-Is a Coles special real? This checks the price history, up to 10 times an hour:
+Is a special real? This checks the price history at every shop that sells it, up to 10 times an hour:
 
 ```bash
 curl "https://pricilla.dev/check?q=tim+tam&state=VIC"
@@ -15,6 +15,8 @@ Or add it to your AI agent as a skill:
 ```bash
 npx skills add PricillaHQ/pricilla-examples
 ```
+
+In Claude Code, use `/plugin install pricilla --marketplace PricillaHQ/pricilla-examples`. In Gemini CLI, use `gemini extensions install https://github.com/PricillaHQ/pricilla-examples`.
 
 ## Get your first prices
 
@@ -41,7 +43,7 @@ NT     $2.62  on special, marked as was $5.25
 
 | I want to | Example | Cost |
 | --- | --- | --- |
-| Check if a Coles special is real | [check_special.py](python/check_special.py), [check-special.mjs](node/check-special.mjs) | Free, no key |
+| Check if a special is real | [check_special.py](python/check_special.py), [check-special.mjs](node/check-special.mjs) | Free, no key |
 | Get a product's price in every state | [first_prices.py](python/first_prices.py), [first-prices.mjs](node/first-prices.mjs) | A$0.175 |
 | Find product keys | [find_products.py](python/find_products.py) | Free |
 | Track prices in a spreadsheet | [price_tracker.py](python/price_tracker.py) | A$0.175 a run |
@@ -55,7 +57,7 @@ NT     $2.62  on special, marked as was $5.25
 | Show prices in a web app without exposing my key | [api-proxy.mjs](node/api-proxy.mjs) | A$0.175 an hour at most |
 | Give prices to Claude Code, Cursor or VS Code | [mcp](mcp) | Free to search |
 | Have an AI build the app | [prompts](prompts) | |
-| Let your AI agent check Coles specials | [coles-special-checker](skills/coles-special-checker) | Free, no key |
+| Let your AI agent check specials | [special-checker](skills/special-checker) | Free, no key |
 
 Costs are for up to 100 products, and extra states are free. Prices cover everything on your list, so the scripts add what they need, and most take it off again afterwards.
 
