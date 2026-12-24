@@ -46,7 +46,7 @@ We don't know of an official public one from any of them. Pricilla is an indepen
 
 [See every shop](https://pricilla.dev/docs#shops-and-history)
 
-## Use it in Claude Code, Cursor or VS Code (MCP server)
+## Use it in Claude, Codex, Antigravity, Cursor or VS Code (MCP server)
 
 Ask your AI app "Which shop is cheapest for Weet-Bix 375g in WA?" and it can look up every shop at once, for free. [Set up the MCP server](mcp)
 
@@ -87,7 +87,7 @@ NT     $2.62  on special, marked as was $5.25
 | Compare Coles and Woolworths specials over a year | [coles_vs_woolworths.py](python/coles_vs_woolworths.py) | A$0.35 |
 | Chart a product's price history | [price_history.py](python/price_history.py) | From A$0.175 |
 | Show prices in a web app without exposing my key | [api-proxy.mjs](node/api-proxy.mjs) | A$0.175 an hour at most |
-| Give prices to Claude Code, Cursor or VS Code | [mcp](mcp) | Free to compare and search |
+| Give prices to Claude, Codex, Antigravity, Cursor or VS Code | [mcp](mcp) | Free to compare and search |
 | Have an AI build the app | [prompts](prompts) | |
 | Let your AI agent check specials | [special-checker](skills/special-checker) | Free, no key |
 
