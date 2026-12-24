@@ -4,12 +4,15 @@ The MCP server is at `https://api.pricilla.dev/mcp`. Connect by signing in, or w
 
 ## Connect by signing in
 
-If your AI app can sign in to MCP servers, it only needs the address. In Claude Code:
+These apps only need the address, not a key:
 
-```bash
-claude mcp add --transport http pricilla https://api.pricilla.dev/mcp
-claude mcp login pricilla
-```
+| App | What to do |
+| --- | --- |
+| Claude | Add a custom connector in settings and paste the address |
+| Claude Code | `claude mcp add --transport http pricilla https://api.pricilla.dev/mcp`, then `claude mcp login pricilla` |
+| Codex | `codex mcp add pricilla --url https://api.pricilla.dev/mcp`. It gives you the sign-in page |
+| Antigravity app | Under MCP Servers, choose Add MCP Server, then Custom. Paste the address, then press Authenticate |
+| Antigravity CLI | `agy mcp add pricilla https://api.pricilla.dev/mcp`. Then type `/mcp`, pick pricilla and choose Authenticate |
 
 A connected app can use the tools below, but it can't open your account page or make keys.
 
