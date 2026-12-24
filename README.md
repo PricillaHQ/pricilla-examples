@@ -1,16 +1,25 @@
 # Australian grocery and retail price API: examples
 
-Get prices from Coles, ALDI, IGA and ten more Australian shops in Python or Node.js, plus Woolworths price history, using the [Pricilla API](https://pricilla.dev). There are no packages to install.
+Get prices by state from Coles, ALDI, IGA and ten more Australian shops in Python or Node.js, plus Woolworths price history, using the [Pricilla API](https://pricilla.dev). There are no packages to install. The free A$1 a month comes back every month, and you don't need a card.
 
-## Try it without a key
+## Is a Coles special real?
 
-Is a special real? This checks the price history at every shop that sells it, up to 10 times an hour:
+Check how long a product was really at its "was" price, and what it costs at other shops. You don't need a key, and you can do it 10 times an hour:
 
 ```bash
 curl "https://pricilla.dev/check?q=tim+tam&state=VIC"
 ```
 
-Or add it to your AI agent as a skill:
+```text
+Arnott's Tim Tam Original Chocolate Biscuits 200g, VIC
+
+ALDI: $4.49, read on 24 Dec 2026. Not on special. It was $4.49 on all 40 days we have readings for...
+Coles: $4.50, marked as was $6.00, read on 24 Dec 2026. It was $6.00 on 104 of the 167 days we have readings for...
+IGA: $6.00, read on 24 Dec 2026. Not on special.
+Woolworths: No price today. Its most common price was $6.00...
+```
+
+You can also [check it on the website](https://pricilla.dev/was-price), or add it to your AI agent as a skill:
 
 ```bash
 npx skills add PricillaHQ/pricilla-examples
@@ -18,9 +27,32 @@ npx skills add PricillaHQ/pricilla-examples
 
 In Claude Code, use `/plugin install pricilla --marketplace PricillaHQ/pricilla-examples`. In Gemini CLI, use `gemini extensions install https://github.com/PricillaHQ/pricilla-examples`.
 
+## Compare the same product at Coles, ALDI and IGA
+
+The check above does this for one product and state. To see every state, open its page, such as [Tim Tams](https://pricilla.dev/prices/arnotts-tim-tam-original-chocolate-biscuits-200g-329607), or pick from [hundreds of groceries](https://pricilla.dev/prices).
+
+In the API, matching products share a `product_uid`, so you can compare a whole list. Shops' own brands usually have no match, so [compare_shops.py](python/compare_shops.py) compares those by price per kilo or litre.
+
+## Is there an ALDI, Coles or IGA price API?
+
+We don't know of an official public one from any of them. Pricilla is an independent API that reads all three:
+
+| Shop | States | History |
+| --- | --- | --- |
+| [Coles](https://pricilla.dev/coles-price-api) | All 8 | Since September 2023, by state since 21 December 2026 |
+| [ALDI](https://pricilla.dev/aldi-price-api) | ACT, NSW, QLD, SA, VIC, WA | Since November 2026 |
+| [IGA](https://pricilla.dev/iga-price-api) | All except TAS | Since December 2026 |
+| [Woolworths](https://pricilla.dev/woolworths-price-api) | One national price | September 2023 to 8 December 2026 only |
+
+[See every shop](https://pricilla.dev/docs#shops-and-history)
+
+## Use it in Claude Code, Cursor or VS Code (MCP server)
+
+Ask your AI app "Which shop is cheapest for Weet-Bix 375g in WA?" and it can look up every shop at once, for free. [Set up the MCP server](mcp)
+
 ## Get your first prices
 
-1. [Get a free key](https://pricilla.dev/get-a-key). You get A$1 a month, which covers 5 requests of up to 100 prices.
+1. [Get a free key](https://pricilla.dev/account). The free A$1 a month covers 5 requests of up to 100 products, each in every state.
 2. Run this:
 
 ```bash
@@ -55,7 +87,7 @@ NT     $2.62  on special, marked as was $5.25
 | Compare Coles and Woolworths specials over a year | [coles_vs_woolworths.py](python/coles_vs_woolworths.py) | A$0.35 |
 | Chart a product's price history | [price_history.py](python/price_history.py) | From A$0.175 |
 | Show prices in a web app without exposing my key | [api-proxy.mjs](node/api-proxy.mjs) | A$0.175 an hour at most |
-| Give prices to Claude Code, Cursor or VS Code | [mcp](mcp) | Free to search |
+| Give prices to Claude Code, Cursor or VS Code | [mcp](mcp) | Free to compare and search |
 | Have an AI build the app | [prompts](prompts) | |
 | Let your AI agent check specials | [special-checker](skills/special-checker) | Free, no key |
 
@@ -63,9 +95,9 @@ Costs are for up to 100 products, and extra states are free. Prices cover everyt
 
 ## Before you build
 
-- **Coles** prices are by state since 21 December 2026. Older ones, back to September 2023, are one national price with some gaps.
-- **Woolworths** is history only, from September 2023 to 8 December 2026. Its website went offline that day after a cyber attack, and [online services won't be back until the new year](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html).
-- State prices come from one store in each state for most shops. [See every shop](https://pricilla.dev/docs#shops-and-history).
+- **Coles** prices before 21 December 2026 are one national price with some gaps.
+- **Woolworths** went offline on 8 December 2026 after a cyber attack, and [online services won't be back until the new year](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html).
+- State prices come from one store in each state for most shops.
 - If we miss a day, there's no price for it. We never guess one.
 - One free key gets 300 searches a day.
 - Top-ups aren't open yet, so the free A$1 a month is the limit for now.
