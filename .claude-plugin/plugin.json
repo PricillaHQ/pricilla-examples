@@ -1,0 +1,23 @@
+{
+  "name": "pricilla",
+  "displayName": "Pricilla",
+  "version": "1.0.0",
+  "description": "Check if a special at an Australian shop is a real saving, using recorded price history. Free, no API key.",
+  "author": {
+    "name": "Pricilla",
+    "email": "support@pricilla.dev",
+    "url": "https://pricilla.dev"
+  },
+  "homepage": "https://pricilla.dev",
+  "repository": "https://github.com/PricillaHQ/pricilla-examples",
+  "license": "MIT",
+  "keywords": [
+    "australia",
+    "specials",
+    "price-history",
+    "price-comparison",
+    "groceries",
+    "pharmacy",
+    "shopping"
+  ]
+}

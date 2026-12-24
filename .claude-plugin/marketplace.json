@@ -1,0 +1,15 @@
+{
+  "name": "pricilla",
+  "description": "Tools for checking Australian shop prices",
+  "owner": {
+    "name": "Pricilla",
+    "email": "support@pricilla.dev"
+  },
+  "plugins": [
+    {
+      "name": "pricilla",
+      "source": "./",
+      "description": "Check if a special at an Australian shop is a real saving, using recorded price history. Free, no API key."
+    }
+  ]
+}
