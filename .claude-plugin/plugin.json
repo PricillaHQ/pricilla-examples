@@ -1,8 +1,8 @@
 {
   "name": "pricilla",
   "displayName": "Pricilla",
-  "version": "1.0.0",
-  "description": "Check if a special at an Australian shop is a real saving, using recorded price history. Free, no API key.",
+  "version": "1.1.0",
+  "description": "Compare Australian shop prices and check if a special is a real saving. Specials need no account; comparing prices needs a free sign-in.",
   "author": {
     "name": "Pricilla",
     "email": "support@pricilla.dev",
@@ -19,5 +19,11 @@
     "groceries",
     "pharmacy",
     "shopping"
-  ]
+  ],
+  "mcpServers": {
+    "pricilla": {
+      "type": "http",
+      "url": "https://api.pricilla.dev/mcp"
+    }
+  }
 }

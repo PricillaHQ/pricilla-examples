@@ -9,7 +9,7 @@
     {
       "name": "pricilla",
       "source": "./",
-      "description": "Check if a special at an Australian shop is a real saving, using recorded price history. Free, no API key."
+      "description": "Compare Australian shop prices and check if a special is a real saving. Specials need no account; comparing prices needs a free sign-in."
     }
   ]
 }

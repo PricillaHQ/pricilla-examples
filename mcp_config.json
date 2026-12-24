@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "pricilla": {
+      "serverUrl": "https://api.pricilla.dev/mcp"
+    }
+  }
+}
