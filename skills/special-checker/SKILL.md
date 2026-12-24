@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs internet access to pricilla.dev
 metadata:
   author: Pricilla
-  version: "1.1.0"
+  version: "1.2.0"
   homepage: https://pricilla.dev/was-price
 ---
 
@@ -20,6 +20,8 @@ curl -s "https://pricilla.dev/check?q=tim+tam+original+200g&state=VIC"
 - `q`: the product. Add the brand and size if you know them.
 - `state`: ACT, NSW, NT, QLD, SA, TAS, VIC or WA. Supermarket prices differ by state, so ask if you don't know it. For anything else, leave it out.
 - `shop`: optional. Finds the best match at one shop, such as `shop=woolworths`. The answer still lists the other shops that sell it.
+
+If the Pricilla `compare_shops` tool is connected and signed in, use it instead. It gives the same prices with a higher limit. If it asks to sign in and the user doesn't want to, use the address above.
 
 ## Steps
 
