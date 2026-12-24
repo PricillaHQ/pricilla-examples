@@ -25,7 +25,7 @@ You can also [check it on the website](https://pricilla.dev/was-price), or add i
 npx skills add PricillaHQ/pricilla-examples
 ```
 
-In Claude Code, use `/plugin install pricilla --marketplace PricillaHQ/pricilla-examples`. In Gemini CLI, use `gemini extensions install https://github.com/PricillaHQ/pricilla-examples`.
+In Claude Code, Codex, Hermes and Antigravity, [install the plugin](mcp#install-the-plugin) to get price comparison too. In Gemini CLI, use `gemini extensions install https://github.com/PricillaHQ/pricilla-examples`.
 
 ## Compare the same product at Coles, ALDI and IGA
 

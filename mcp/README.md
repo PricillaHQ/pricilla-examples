@@ -1,6 +1,41 @@
 # Use Pricilla from your AI agent
 
-The MCP server is at `https://api.pricilla.dev/mcp`. Connect by signing in, or with a free key.
+The MCP server is at `https://api.pricilla.dev/mcp`. Install the plugin, or connect the server yourself by signing in or with a free key.
+
+## Install the plugin
+
+The plugin adds the special checker and live price comparison. The checker works without an account, and comparing prices needs a free sign-in.
+
+**Claude Code**
+
+```bash
+claude plugin marketplace add PricillaHQ/pricilla-examples
+claude plugin install pricilla@pricilla
+claude mcp login plugin:pricilla:pricilla
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add PricillaHQ/pricilla-examples
+codex plugin add pricilla@pricilla
+codex mcp login pricilla
+```
+
+**Hermes**
+
+```bash
+hermes plugins install PricillaHQ/pricilla-examples --enable
+hermes mcp login pricilla
+```
+
+**Antigravity CLI**
+
+```bash
+agy plugin install https://github.com/PricillaHQ/pricilla-examples
+```
+
+In Antigravity, then open `/plugin`, expand pricilla and choose Sign in.
 
 ## Connect by signing in
 
