@@ -19,7 +19,7 @@ Build a grocery price tracker with the Pricilla API. Read https://pricilla.dev/d
 ## Is this special real?
 
 ```text
-Build a one-page tool that checks if a Coles special is real. It doesn't need an API key.
+Build a one-page tool that checks if a special is real. It doesn't need an API key.
 
 - I type a product and pick a state.
 - The server calls https://pricilla.dev/check?q=PRODUCT&state=STATE, which returns plain text. Send a User-Agent with the app's name.
