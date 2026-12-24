@@ -1,4 +1,4 @@
-"""Is this Coles special real? No key needed, up to 10 checks an hour.
+"""Is this special real? No key needed, up to 10 checks an hour.
 
     python check_special.py "tim tam" VIC
 """
