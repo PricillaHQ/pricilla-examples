@@ -1,6 +1,21 @@
 # Use Pricilla from your AI agent
 
-The MCP server is at `https://api.pricilla.dev/mcp`. It needs [a free key](https://pricilla.dev/account), set as `PRICILLA_API_KEY` where your agent runs.
+The MCP server is at `https://api.pricilla.dev/mcp`. Connect by signing in, or with a free key.
+
+## Connect by signing in
+
+If your AI app can sign in to MCP servers, it only needs the address. In Claude Code:
+
+```bash
+claude mcp add --transport http pricilla https://api.pricilla.dev/mcp
+claude mcp login pricilla
+```
+
+A connected app can use the tools below, but it can't open your account page or make keys.
+
+## Connect with a key
+
+Set [a free key](https://pricilla.dev/account) as `PRICILLA_API_KEY` where your agent runs. Then:
 
 | App | What to do |
 | --- | --- |
@@ -11,8 +26,6 @@ The MCP server is at `https://api.pricilla.dev/mcp`. It needs [a free key](https
 ```bash
 claude mcp add --transport http pricilla https://api.pricilla.dev/mcp --header "Authorization: Bearer $PRICILLA_API_KEY"
 ```
-
-It doesn't work in apps that only connect by signing in, because it needs a key in a header.
 
 ## Things to ask
 
