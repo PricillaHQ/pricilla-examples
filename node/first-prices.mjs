@@ -1,4 +1,4 @@
-// Search for a product, then get its latest price in every state. Costs A$0.175, which your free A$1 covers.
+// Search for a product, then get its latest price in every state. Costs A$0.175, which your free A$5.50 a month covers.
 //   node first-prices.mjs "vegemite 380g"
 import { addToList, prices, search } from "./pricilla.mjs";
 

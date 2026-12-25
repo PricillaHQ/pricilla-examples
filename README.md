@@ -1,6 +1,6 @@
 # Australian grocery and retail price API: examples
 
-Get prices by state from Coles, ALDI, IGA and ten more Australian shops in Python or Node.js, plus Woolworths price history, using the [Pricilla API](https://pricilla.dev). There are no packages to install. The free A$1 a month comes back every month, and you don't need a card.
+Get prices by state from Coles, ALDI, IGA and ten more Australian shops in Python or Node.js, plus Woolworths price history, using the [Pricilla API](https://pricilla.dev). There are no packages to install. You get A$5.50 free every month, enough for 100 products every day, and you don't need a card.
 
 ## Is a Coles special real?
 
@@ -68,7 +68,7 @@ Ask your AI app "Which shop is cheapest for Weet-Bix 375g in WA?" and it can loo
 
 ## Get your first prices
 
-1. [Get a free key](https://pricilla.dev/account). The free A$1 a month covers 5 requests of up to 100 products, each in every state.
+1. [Get a free key](https://pricilla.dev/account). The free A$5.50 a month covers 31 requests, enough for 100 products every day, each in every state.
 2. Run this:
 
 ```bash
@@ -98,7 +98,7 @@ NT     $2.62  on special, marked as was $5.25
 | Track prices in a spreadsheet | [price_tracker.py](python/price_tracker.py) | A$0.175 a run |
 | See what's on special | [specials.py](python/specials.py) | Free, after a tracker run |
 | Get a Discord alert when prices drop | [price_drops.py](python/price_drops.py) | Free, after a tracker run |
-| Track prices every week without a server | [weekly-prices.yml](github-actions/weekly-prices.yml) | Fits in the free A$1 a month |
+| Track prices every week without a server | [weekly-prices.yml](github-actions/weekly-prices.yml) | Fits in the free A$5.50 a month |
 | Compare the same shop across states | [cheapest_state.py](python/cheapest_state.py) | A$0.175 |
 | Compare Coles and ALDI by price per kg or litre | [compare_shops.py](python/compare_shops.py) | A$0.175 |
 | Compare Coles and Woolworths specials over a year | [coles_vs_woolworths.py](python/coles_vs_woolworths.py) | A$0.35 |
@@ -117,7 +117,7 @@ Costs are for up to 100 products, and extra states are free. Prices cover everyt
 - State prices come from one store in each state for most shops.
 - If we miss a day, there's no price for it. We never guess one.
 - One free key gets 300 searches a day.
-- Top-ups aren't open yet, so the free A$1 a month is the limit for now.
+- Top-ups aren't open yet, so the free A$5.50 a month is the limit for now. Building something real? [Builder](https://pricilla.dev/builder) gives approved projects A$30 a month for 3 months.
 - If you need thousands of products a day, other services cost less. [Compare them](https://pricilla.dev/compare).
 
 ## Using the prices

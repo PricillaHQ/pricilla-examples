@@ -1,4 +1,4 @@
-# Saves your watchlist's prices once a week, for nothing: GitHub runs it, and up to 100 products fit in Pricilla's free A$1 a month.
+# Saves your watchlist's prices once a week, for nothing: GitHub runs it, and up to 100 products fit in Pricilla's free A$5.50 a month.
 #
 # 1. Make a PRIVATE copy of this repo. The terms don't allow publishing the raw prices as a dataset.
 # 2. Move this file to .github/workflows/weekly-prices.yml

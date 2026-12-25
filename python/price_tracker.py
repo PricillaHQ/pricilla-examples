@@ -1,6 +1,6 @@
 """Track the products in watchlist.txt. Each run adds the latest prices to prices.csv.
 
-Up to 100 products cost A$0.175 a run, so once a week fits in the free A$1 a month.
+Up to 100 products cost A$0.175 a run, so even once a day fits in the free A$5.50 a month.
 
     python price_tracker.py
 """
