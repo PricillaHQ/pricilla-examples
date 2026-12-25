@@ -27,21 +27,21 @@ npx skills add PricillaHQ/pricilla-examples
 
 In Claude Code, Codex, Hermes and Antigravity, [install the plugin](mcp#install-the-plugin) to get price comparison too. In Gemini CLI, use `gemini extensions install https://github.com/PricillaHQ/pricilla-examples`.
 
-## Is the protein version worth it?
+## Is the protein version healthier?
 
-Compare a high protein product with its regular version: protein, sugar and price per 100 g, and what each extra gram costs. You don't need a key:
+Check a protein product against its regular version. You don't need a key:
 
 ```bash
-curl "https://pricilla.dev/protein-checker.md?q=instant+oats"
+curl "https://pricilla.dev/protein-checker.md?q=h2coco"
 ```
 
 ```text
-## Red Tractor Protein Instant Oats Original 750g
+## H2coco Protein Chocolate Coconut Water 500mL
 
-7.5 g more protein per 100 g than the regular version, for 43c more. Each extra gram of protein costs 6c. It has 0.3 g more sugar.
+**Less healthy than the regular one.** More sugar and saturated fat.
 ```
 
-The answer is Markdown, so an AI model can read it as it is. Leave out `?q=` to get every comparison in one table, or [use the website](https://pricilla.dev/protein-checker).
+The answer is Markdown with the numbers and rules behind it, so an AI model can read it as it is. Leave out `?q=` to get every comparison in one table, or [use the website](https://pricilla.dev/protein-checker).
 
 ## Compare the same product at Coles, ALDI and IGA
 
@@ -92,7 +92,7 @@ NT     $2.62  on special, marked as was $5.25
 | I want to | Example | Cost |
 | --- | --- | --- |
 | Check if a special is real | [check_special.py](python/check_special.py), [check-special.mjs](node/check-special.mjs) | Free, no key |
-| Compare a protein product with its regular version | [protein_checker.py](python/protein_checker.py) | Free, no key |
+| Check if a protein product is healthier than the regular one | [protein_checker.py](python/protein_checker.py) | Free, no key |
 | Get a product's price in every state | [first_prices.py](python/first_prices.py), [first-prices.mjs](node/first-prices.mjs) | A$0.175 |
 | Find product keys | [find_products.py](python/find_products.py) | Free |
 | Track prices in a spreadsheet | [price_tracker.py](python/price_tracker.py) | A$0.175 a run |

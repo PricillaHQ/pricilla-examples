@@ -1,4 +1,4 @@
-"""Is the protein version worth it? No key needed.
+"""Is the protein version healthier than the regular one? No key needed.
 
     python protein_checker.py "oats"
     python protein_checker.py "https://www.coles.com.au/product/..."
