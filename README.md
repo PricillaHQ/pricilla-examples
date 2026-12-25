@@ -27,6 +27,22 @@ npx skills add PricillaHQ/pricilla-examples
 
 In Claude Code, Codex, Hermes and Antigravity, [install the plugin](mcp#install-the-plugin) to get price comparison too. In Gemini CLI, use `gemini extensions install https://github.com/PricillaHQ/pricilla-examples`.
 
+## Is the protein version healthier?
+
+Check a protein product against its regular version. You don't need a key:
+
+```bash
+curl "https://pricilla.dev/protein-checker.md?q=h2coco"
+```
+
+```text
+## H2coco Protein Chocolate Coconut Water 500mL
+
+**Less healthy than the regular one.** More sugar and saturated fat.
+```
+
+The answer is Markdown with the numbers and rules behind it, so an AI model can read it as it is. Leave out `?q=` to get every comparison in one table, or [use the website](https://pricilla.dev/protein-checker).
+
 ## Compare the same product at Coles, ALDI and IGA
 
 The check above does this for one product and state. To see every state, open its page, such as [Tim Tams](https://pricilla.dev/prices/arnotts-tim-tam-original-chocolate-biscuits-200g-329607), or pick from [hundreds of groceries](https://pricilla.dev/prices).
@@ -76,6 +92,7 @@ NT     $2.62  on special, marked as was $5.25
 | I want to | Example | Cost |
 | --- | --- | --- |
 | Check if a special is real | [check_special.py](python/check_special.py), [check-special.mjs](node/check-special.mjs) | Free, no key |
+| Check if a protein product is healthier than the regular one | [protein_checker.py](python/protein_checker.py) | Free, no key |
 | Get a product's price in every state | [first_prices.py](python/first_prices.py), [first-prices.mjs](node/first-prices.mjs) | A$0.175 |
 | Find product keys | [find_products.py](python/find_products.py) | Free |
 | Track prices in a spreadsheet | [price_tracker.py](python/price_tracker.py) | A$0.175 a run |

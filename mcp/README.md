@@ -69,6 +69,7 @@ claude mcp add --transport http pricilla https://api.pricilla.dev/mcp --header "
 
 - "Which shop is cheapest for Tim Tams in Queensland?"
 - "Doritos are half price at Coles. Is that a real special?"
+- "Is Chobani's protein yoghurt healthier than the regular one?"
 - "Find Vegemite 380g at Coles in every state and add it to my list."
 - "Get today's prices for my list and tell me what's on special."
 - "Show me the price history for Tim Tams in Victoria since January."
@@ -78,6 +79,7 @@ claude mcp add --transport http pricilla https://api.pricilla.dev/mcp --header "
 | Tool | Cost |
 | --- | --- |
 | `compare_shops`: one product at every shop, and if its special is real | Free, up to 20 products an hour |
+| `check_protein`: if a protein product is healthier than its regular version | Free |
 | `search`, `catalogue_list`, `catalogue_add`, `catalogue_remove`, `balance`, `coverage` | Free |
 | `prices` | A$0.175 for each page of up to 100 products, in every state on your list. Free with `quote_only` |
 | `history` | A$0.175 for each page of up to 100 days, in every state |
