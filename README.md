@@ -1,6 +1,6 @@
-# Australian retail price database and API: examples
+# Australian and New Zealand retail price API: examples
 
-[Pricilla](https://pricilla.dev) is a database of Australian retail prices, from groceries and pharmacy to homewares and PC parts. These examples get its prices in Python or Node.js. Shops that price by state, such as Coles, ALDI and IGA, come with every state by default. There are no packages to install. You get A$5.50 free every month, enough for 100 products every day, and you don't need a card.
+[Pricilla](https://pricilla.dev) is a database of Australian and New Zealand retail prices, from groceries and pharmacy to homewares and PC parts. These examples get its prices in Python or Node.js. Shops that price by state, such as Coles, ALDI and IGA, come with every state by default. There are no packages to install. You get A$5.50 free every month, enough for 100 products every day, and you don't need a card.
 
 ## Is a Coles special real?
 
