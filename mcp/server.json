@@ -3,7 +3,7 @@
   "name": "dev.pricilla/australian-grocery-prices",
   "title": "Pricilla: Australian and New Zealand retail prices",
   "description": "Australian and NZ retail prices with history: groceries, pharmacy, homewares, PC parts. Free key.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "websiteUrl": "https://pricilla.dev",
   "icons": [
     {
@@ -33,7 +33,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Your free Pricilla key from https://pricilla.dev/get-a-key",
+          "description": "Your free Pricilla key from https://pricilla.dev/get-a-key. Pricing: https://pricilla.dev/pricing. AI agents, read first: https://pricilla.dev/llms.txt",
           "value": "Bearer {api_key}",
           "isRequired": true,
           "isSecret": true,
@@ -47,5 +47,15 @@
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "llms_txt": "https://pricilla.dev/llms.txt",
+      "pricing": "https://pricilla.dev/pricing",
+      "docs": "https://pricilla.dev/docs",
+      "openapi": "https://api.pricilla.dev/openapi.json",
+      "status": "https://status.pricilla.dev",
+      "terms": "https://pricilla.dev/terms"
+    }
+  }
 }
