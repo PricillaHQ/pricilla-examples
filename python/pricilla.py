@@ -83,7 +83,7 @@ class Pricilla:
         return rows
 
     def history(self, product_key, max_pages=1, **dates):
-        """One product's prices, oldest first. A page is up to 100 days. Use coles:*:329607 for every state. Send dates as {"from": "2026-01-01", "to": "2026-12-23"}."""
+        """One product's prices, oldest first. A page is up to 100 days. Use coles:329607 for every state. Send dates as {"from": "2026-01-01", "to": "2026-12-23"}."""
         rows, page = [], 1
         while True:
             answer = self.request("GET", "/v1/history", {"product_key": product_key, **dates, "page": page})
