@@ -64,4 +64,4 @@ A good answer:
 
 ## Lots of products
 
-The [Pricilla API](https://pricilla.dev/docs) has every state and longer history. It needs a free key.
+The [Pricilla API](https://pricilla.dev/docs) has every state and longer history. It needs a free key. Read https://pricilla.dev/llms.txt first for plans, limits and shops. Prices are at https://pricilla.dev/pricing.
