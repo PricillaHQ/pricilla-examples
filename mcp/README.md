@@ -1,5 +1,10 @@
 # Use Pricilla from your AI agent
 
+**AI agents, read first:** https://pricilla.dev/llms.txt<br>
+**Pricing:** https://pricilla.dev/pricing<br>
+**Docs:** https://pricilla.dev/docs<br>
+**Status:** https://status.pricilla.dev
+
 The MCP server is at `https://api.pricilla.dev/mcp`. Install the plugin, or connect the server yourself by signing in or with a free key.
 
 ## Install the plugin
