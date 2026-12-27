@@ -118,11 +118,11 @@ Costs are for up to 100 products, and extra states are free. Prices cover everyt
 ## Before you build
 
 - **Coles** prices before 21 December 2026 are one national price with some gaps.
-- **Woolworths** went offline on 8 December 2026 after a cyber attack, and [online services won't be back until the new year](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html).
+- We do daily runs of every shop. **Woolworths, BIG W, New World and PAK'nSAVE** have taken their own websites offline because of cyber attacks, so there are no current prices on them to read. You can use their past prices until they're back. [Dates and sources for each shop](https://pricilla.dev/docs#shops-and-history).
 - State prices come from one store in each state for most shops.
 - If we miss a day, there's no price for it. We never guess one.
 - One free key gets 300 searches a day.
-- Top-ups aren't open yet, so the free A$5.50 a month is the limit for now. Building something real? [Builder](https://pricilla.dev/builder) gives approved projects A$30 a month for 3 months.
+- Paid plans and top-ups are planned for February 2027, so the free A$5.50 a month is the limit for now. Need more before then? [Builder](https://pricilla.dev/builder) gives approved projects A$30 a month for 3 months.
 - If you need thousands of products a day, other services cost less. [Compare them](https://pricilla.dev/compare).
 
 ## Using the prices
