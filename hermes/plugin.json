@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pricilla",
+  "version": "1.3.0",
+  "description": "Check if a special at an Australian shop is a real saving, using Pricilla's recorded price history. Free, no account. Product names or codes, and the state or shop if given, are sent to pricilla.dev, which the author runs.",
+  "author": {
+    "name": "Pricilla",
+    "email": "support@pricilla.dev",
+    "url": "https://pricilla.dev"
+  },
+  "homepage": "https://pricilla.dev/was-price",
+  "repository": "https://github.com/PricillaHQ/pricilla-examples",
+  "license": "MIT",
+  "keywords": [
+    "australia",
+    "specials",
+    "price-history",
+    "shopping"
+  ]
+}
