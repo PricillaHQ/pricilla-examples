@@ -69,7 +69,11 @@ We don't know of an official public one from any of them. Pricilla is an indepen
 
 ## Use it in Claude, Codex, Antigravity, Cursor or VS Code (MCP server)
 
-Ask your AI app "Which shop is cheapest for Weet-Bix 375g in WA?" and it can look up every shop at once, for free. [Set up the MCP server](mcp)
+Ask your AI app "Which shop is cheapest for Weet-Bix 375g in WA?" and it can look up every shop at once, for free. [Set up the MCP server](mcp), or try the demo first, with no key or account:
+
+```bash
+claude mcp add --transport http pricilla-demo https://api.pricilla.dev/mcp/demo
+```
 
 ## Get your first prices
 
