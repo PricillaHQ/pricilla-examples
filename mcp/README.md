@@ -7,6 +7,16 @@
 
 The MCP server is at `https://api.pricilla.dev/mcp`. Install the plugin, or connect the server yourself by signing in or with a free key.
 
+## Try it now, no key
+
+The demo at `https://api.pricilla.dev/mcp/demo` has real prices for a few products, such as Tim Tams, Vegemite and Weet-Bix, with the last 90 days of history. You don't need a key or an account.
+
+```bash
+claude mcp add --transport http pricilla-demo https://api.pricilla.dev/mcp/demo
+```
+
+In Claude, add a custom connector in settings and paste the address. In Cursor, copy [cursor-demo.mcp.json](cursor-demo.mcp.json) to `.cursor/mcp.json`. Then ask: "Which shop is cheapest for Tim Tams in Queensland?"
+
 ## Install the plugin
 
 The plugin adds the special checker and live price comparison. The checker works without an account, and comparing prices needs a free sign-in.
