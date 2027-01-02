@@ -1,6 +1,6 @@
 ---
 name: special-checker
-description: Check if a special at an Australian shop is a real saving, using recorded price history. Shows the product at every shop that sells it, with the price now, the "was" price, how often it was recorded at that price and the lowest price seen. Covers groceries, pharmacy, homewares and PC parts at shops including Coles, Woolworths (past prices), ALDI, IGA, Kmart, Chemist Warehouse, Priceline and Umart. Use when someone in Australia asks if a special, half-price deal or discount is genuine or worth buying, what something costs, or which shop is cheapest. Free, no API key.
+description: Check if a special at an Australian shop is a real saving, using recorded price history. Shows the product at every shop that sells it, with the price now, the "was" price, how often it was recorded at that price and the lowest price seen. Covers groceries, pharmacy, homewares and PC parts at shops including Coles, Woolworths, ALDI, IGA, Kmart, Chemist Warehouse, Priceline and Umart. Use when someone in Australia asks if a special, half-price deal or discount is genuine or worth buying, what something costs, or which shop is cheapest. Free, no API key.
 license: MIT
 compatibility: Needs internet access to pricilla.dev
 metadata:

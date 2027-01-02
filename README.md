@@ -18,10 +18,10 @@ curl "https://pricilla.dev/check?q=tim+tam&state=VIC"
 ```text
 Arnott's Tim Tam Original Chocolate Biscuits 200g, VIC
 
-ALDI: $4.49, read on 24 Dec 2026. Not on special. It was $4.49 on all 40 days we have readings for...
-Coles: $4.50, marked as was $6.00, read on 24 Dec 2026. It was $6.00 on 104 of the 167 days we have readings for...
-IGA: $6.00, read on 24 Dec 2026. Not on special.
-Woolworths: No price today. Its most common price was $6.00...
+ALDI: $4.49, read on 2 Jan 2027. Not on special. It was $4.49 on all 49 days we have readings for...
+IGA: $4.50, marked as was $6.00, read on 2 Jan 2027. It was $6.00 on 9 of the 9 days we have readings for...
+Coles: $6.00, read on 2 Jan 2027. Not on special. Its most common price was $6.00, on 102 of the 172 days we have readings for...
+Woolworths: $6.00, read on 2 Jan 2027. Its most common price was $6.00, on 95 of the 160 days we have readings for...
 ```
 
 You can also [check it on the website](https://pricilla.dev/was-price), or add it to your AI agent as a skill:
@@ -63,7 +63,7 @@ We don't know of an official public one from any of them. Pricilla is an indepen
 | [Coles](https://pricilla.dev/coles-price-api) | All 8 | Since September 2023, by state since 21 December 2026 |
 | [ALDI](https://pricilla.dev/aldi-price-api) | ACT, NSW, QLD, SA, VIC, WA | Since November 2026 |
 | [IGA](https://pricilla.dev/iga-price-api) | All except TAS | Since December 2026 |
-| [Woolworths](https://pricilla.dev/woolworths-price-api) | One national price | September 2023 to 8 December 2026 only |
+| [Woolworths](https://pricilla.dev/woolworths-price-api) | One national price | Since September 2023 |
 
 [See every shop](https://pricilla.dev/docs#shops-and-history)
 
@@ -122,12 +122,12 @@ Costs are for up to 100 products, and extra states are free. Prices cover everyt
 ## Before you build
 
 - **Coles** prices before 21 December 2026 are one national price with some gaps.
-- We do daily runs of every shop. **Woolworths, BIG W, New World and PAK'nSAVE** have taken their own websites offline because of cyber attacks, so there are no current prices on them to read. You can use their past prices until they're back. [Dates and sources for each shop](https://pricilla.dev/docs#shops-and-history).
+- We do daily runs of every shop. **BIG W, New World and PAK'nSAVE** have taken their own websites offline because of cyber attacks, so there are no current prices on them to read. You can use their past prices until they're back. [Dates and sources for each shop](https://pricilla.dev/docs#shops-and-history).
 - State prices come from one store in each state for most shops.
 - If we miss a day, there's no price for it. We never guess one.
 - One free key gets 300 searches a day.
 - Paid plans and top-ups are planned for February 2027, so the free A$5.50 a month is the limit for now. Need more before then? [Builder](https://pricilla.dev/builder) gives approved projects A$30 a month for 3 months.
-- If you need thousands of products a day, other services cost less. [Compare them](https://pricilla.dev/compare).
+- [See how we compare](https://pricilla.dev/compare) with other price APIs.
 
 ## Using the prices
 
