@@ -3,8 +3,8 @@
     python coles_vs_woolworths.py
     python coles_vs_woolworths.py coles:VIC:329607 woolworths:AU:36066
 
-Find keys for other products with find_products.py. Woolworths' website has been offline since 8 December 2026,
-so this compares the year up to then. Prices are national and leave out multi-buy deals.
+Find keys for other products with find_products.py. Woolworths' website was offline for most of December 2026,
+so this compares the year up to 8 December. Prices are national and leave out multi-buy deals.
 """
 import sys
 
